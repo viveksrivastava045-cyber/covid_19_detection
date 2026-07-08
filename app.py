@@ -85,7 +85,7 @@ st.header("👨‍💻 Developer Corner")
 st.markdown("""
 **Developer:** Vivek Srivastava
 
-🔗 **LinkedIn:** https://www.linkedin.com/in/YOUR_LINKEDIN
+🔗 **LinkedIn:** www.linkedin.com/in/vivek-srivastava-0a878a329
 
-💻 **GitHub:** https://github.com/YOUR_GITHUB
+💻 **GitHub:** https://github.com/viveksrivastava045-cyber/covid_19_detection
 """)
